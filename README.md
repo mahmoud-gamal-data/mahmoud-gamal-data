@@ -27,3 +27,5 @@ Power BI (DAX, Power Query) · SQL (joins, CTEs, window functions) · Excel (Piv
 ## Practice
 
 Earlier practice work, kept for the record: [excel-tasks](https://github.com/mahmoud-gamal-data/excel-tasks), my first Excel workbooks on lookup functions, pivot tables, Excel tables and database normalisation.
+
+[sql-assignments](https://github.com/mahmoud-gamal-data/sql-assignments), my SQL assignments from the Route Academy data analysis track, written by hand.
