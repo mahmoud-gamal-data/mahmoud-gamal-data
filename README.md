@@ -11,6 +11,8 @@ My favourite part of the work is where a messy dataset becomes one number a mana
 | Project | What it is |
 |---|---|
 | [Real-estate collections dashboard](https://github.com/mahmoud-gamal-data/real-estate-collections-dashboard) | 35-page interactive collections and receivables dashboard for a real-estate developer: EGP 13.9B portfolio, bank and cash split, installment schedules. HTML/CSS/JS, course project. |
+| [E-commerce sales analysis](https://github.com/mahmoud-gamal-data/ecommerce-sales-analysis) | Excel dashboard on two years of real Online Retail II transactions: 959,912 cleaned sales lines, £18.6M revenue, pivot summary, KPI definitions and native Excel charts. |
+| [Call center performance analysis](https://github.com/mahmoud-gamal-data/call-center-performance-analysis) | Excel dashboard on six years of real Ramsey County contact-centre data: 163,779 calls, abandonment, speed of answer and handle time across six queues, with a stated data-limitations section. |
 
 ## Toolkit
 
