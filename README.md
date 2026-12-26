@@ -23,3 +23,7 @@ Power BI (DAX, Power Query) · SQL (joins, CTEs, window functions) · Excel (Piv
 ## Get in touch
 
 [LinkedIn](https://www.linkedin.com/in/mahmoud-gamal-892bbb2a6) · mg2562003456@gmail.com
+
+## Practice
+
+Earlier practice work, kept for the record: [excel-tasks](https://github.com/mahmoud-gamal-data/excel-tasks), my first Excel workbooks on lookup functions, tables and named ranges.
